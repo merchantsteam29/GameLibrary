@@ -64,12 +64,25 @@
   {
     "id": "blatant",
     "title": "BLATANT",
-    "desc": "A military shooter where one player secretly has cheats. Watch the kill replays, argue, and vote out the hacker before they get away with it. Play with bots or online with friends. Windows download.",
+    "desc": "A military shooter where one player secretly has cheats. Watch the kill replays, argue, and vote out the hacker before they get away with it. Win money for the shop. Play with bots or online with friends. Windows download.",
     "url": "https://merchantsteam29.github.io/blatant/",
     "thumb": "thumbs/blatant.png",
     "added": 1798599830120,
     "download": true,
     "updates": [
+      {
+        "version": "1.1",
+        "date": "2026-12-29",
+        "title": "Money, shop and accounts",
+        "notes": [
+          "Aiming works on every gun: five of them have a new red-dot sight with real zoom, and the sniper keeps its scope.",
+          "Winning pays: $3,000 as the hacker, $1,000 clean.",
+          "New shop with gun finishes, uniforms, sight dots and profile pictures. Looks only.",
+          "Pick your gamertag and picture, or use your own. Make an account to keep it all on any PC.",
+          "More realistic base: new light and sky, dirt, worn paint, weeds, floodlights and trees beyond the wall.",
+          "Everyone in a room needs version 1.1."
+        ]
+      },
       {
         "version": "1.0",
         "date": "2026-12-29",
