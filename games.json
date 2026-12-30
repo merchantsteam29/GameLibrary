@@ -62,6 +62,29 @@
     ]
   },
   {
+    "id": "blatant",
+    "title": "BLATANT",
+    "desc": "A military shooter where one player secretly has cheats. Watch the kill replays, argue, and vote out the hacker before they get away with it. Play with bots or online with friends. Windows download.",
+    "url": "https://merchantsteam29.github.io/blatant/",
+    "thumb": "thumbs/blatant.png",
+    "added": 1798599830120,
+    "download": true,
+    "updates": [
+      {
+        "version": "1.0",
+        "date": "2026-12-29",
+        "title": "BLATANT",
+        "notes": [
+          "New game: a military shooter where one player secretly has cheats and everyone else has to work out who.",
+          "32 cheats for the hacker, from aimbot and wallhacks to framing somebody else.",
+          "Watch replays of anyone's kills, argue in chat and vote.",
+          "Play with bots, or online with friends using a room code.",
+          "This one is a Windows download, not a browser game."
+        ]
+      }
+    ]
+  },
+  {
     "id": "bonkbowl",
     "title": "Bonk Bowl",
     "desc": "3-player party game on one keyboard. Dash into your friends and bonk them off a crumbling hex arena. Last blob standing wins.",

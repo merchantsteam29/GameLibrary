@@ -119,7 +119,8 @@ app.whenReady().then(async () => {
     let url = pagesUrl(dir);
     if (!url && pagesUrl(HERE)) { mirror(dir, path.join(HERE, 'play', id)); url = `${pagesUrl(HERE)}play/${id}/`; }
     const updates = readUpdates(dir);
-    games.push({ id, title, desc, url, thumb, added, ...(updates.length ? { updates } : {}) });
+    const download = fs.existsSync(path.join(dir, 'download.txt')); // a Windows game, its page is a download page
+    games.push({ id, title, desc, url, thumb, added, ...(download ? { download } : {}), ...(updates.length ? { updates } : {}) });
     console.log(`${title.padEnd(20)} ${url || '(not online)'}`);
   }
   fs.writeFileSync(path.join(HERE, 'games.json'), JSON.stringify(games, null, 2) + '\n');

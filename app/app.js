@@ -53,7 +53,7 @@ function updateEl(u, g) {
   body.append(head, h, ul);
   if (g) {
     const row = document.createElement('div'); row.className = 'post-actions';
-    const pl = document.createElement('button'); pl.className = 'play small'; pl.textContent = '▶ Play'; pl.disabled = !!g.missing; pl.onclick = () => play(g.id);
+    const pl = document.createElement('button'); pl.className = 'play small'; pl.textContent = playText(g); pl.disabled = !!g.missing; pl.onclick = () => play(g.id);
     row.append(pl); body.append(row);
   }
   art.append(body);
@@ -109,7 +109,7 @@ function renderGrid() {
     card.className = 'card' + (g.missing ? ' missing' : '');
     card.tabIndex = 0;
     const th = document.createElement('div'); th.className = 'thumb'; paintThumb(th, g);
-    const quick = document.createElement('button'); quick.className = 'quick'; quick.textContent = '▶'; quick.title = 'Play now';
+    const quick = document.createElement('button'); quick.className = 'quick'; quick.textContent = g.download ? '⬇' : '▶'; quick.title = g.download ? 'Get the Windows download' : 'Play now';
     quick.onclick = e => { e.stopPropagation(); play(g.id); };
     th.append(quick);
     if (running.has(g.id)) { const b = document.createElement('span'); b.className = 'badge'; b.textContent = 'RUNNING'; card.append(b); }
@@ -127,6 +127,9 @@ function renderGrid() {
   $('#newsDot').hidden = !games.some(isNew);
 }
 
+// a few games are Windows downloads (their page has the download), not browser games
+function playText(g) { return g.download ? '⬇ Get it for Windows' : '▶ Play'; }
+
 function renderDetail(g) {
   document.title = g.title + ' — Game Library';
   paintThumb($('#d-thumb'), g);
@@ -138,7 +141,7 @@ function renderDetail(g) {
     const span = document.createElement('span'); span.textContent = s; $('#d-stats').append(span);
   }
   const isRun = running.has(g.id);
-  $('#d-play').textContent = g.missing && g.missingText ? g.missingText : isRun ? '● Running — switch to it' : '▶ Play';
+  $('#d-play').textContent = g.missing && g.missingText ? g.missingText : isRun ? '● Running — switch to it' : playText(g);
   $('#d-play').classList.toggle('running', isRun);
   $('#d-play').disabled = !!g.missing;
   $('#d-fav').textContent = g.favorite ? '★' : '☆';
