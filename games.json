@@ -71,6 +71,18 @@
     "download": true,
     "updates": [
       {
+        "version": "1.2",
+        "date": "2026-12-30",
+        "title": "Smarter bots",
+        "notes": [
+          "Bots now have ten routines: they patrol, circle around, hold corners, watch from upstairs, sneak, dash and ambush.",
+          "They take different ways across the base instead of all running the same lanes.",
+          "They react faster, notice nearby gunfire, chase you when you get away and run for cover when hurt.",
+          "Fixed: the first match after opening the game could pick the same hacker every time.",
+          "Works online with version 1.1. Whoever hosts needs 1.2 for the new bots."
+        ]
+      },
+      {
         "version": "1.1",
         "date": "2026-12-29",
         "title": "Money, shop and accounts",
