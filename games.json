@@ -71,6 +71,23 @@
     "download": true,
     "updates": [
       {
+        "version": "1.5",
+        "date": "2026-12-31",
+        "title": "New moves and smarter bots",
+        "notes": [
+          "Every animation is new, except how people die: running, sprinting, side steps, walking backwards, crouching, jumping, landing and turning. Feet stay where they step instead of sliding.",
+          "Every gun has its own reload, in your hands and on other players. The shotgun is pumped, the sniper bolt is worked, and you see grenades being thrown.",
+          "Lean round corners with Q and E, or left and right on the D-pad. Bots lean too. Swapping guns is now F or the mouse wheel.",
+          "Bots no longer ban you for being good. They watch the replays before voting and look for real signs of cheating, like shots through walls or snapping onto heads.",
+          "If you're accused, say so: telling them you're clean helps, unless they really saw something.",
+          "Bots throw grenades to flush you out, and run from yours.",
+          "They keep their gun on the corner you went behind, switch to the pistol when they run dry up close, and turn on whoever is shooting them.",
+          "A cheating bot is more careful when people are watching.",
+          "No more timers when you vote or pick your gun. They end when everyone presses Ready. The host can stop waiting for somebody who has walked away.",
+          "Everyone in a room needs version 1.5."
+        ]
+      },
+      {
         "version": "1.4",
         "date": "2026-12-31",
         "title": "Pier 9 and secret goals",
