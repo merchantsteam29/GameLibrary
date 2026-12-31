@@ -71,6 +71,18 @@
     "download": true,
     "updates": [
       {
+        "version": "1.6",
+        "date": "2026-12-31",
+        "title": "Crates with a scanner",
+        "notes": [
+          "Crates in the shop. Scan one for free and see exactly what is inside, then take it for $1,500 of the money you win in matches. The next crate comes after you take this one, and you never get the same thing twice.",
+          "Eight new gun skins that change the shape of the gun too, on all six guns: a shark, molten rock, crystals with a ring around the barrel, wings, hex armour, candy, toxic tanks and a zebra.",
+          "New uniforms and sights in the crates as well. Everything is for looks only.",
+          "There is no real money anywhere in this game, and there never will be.",
+          "Bots go easier on quiet cheating. Using only things nobody can see, like ESP, rarely gets you banned in the first round. Aimbots and flying still do."
+        ]
+      },
+      {
         "version": "1.5",
         "date": "2026-12-31",
         "title": "New moves and smarter bots",
