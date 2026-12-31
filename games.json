@@ -71,6 +71,21 @@
     "download": true,
     "updates": [
       {
+        "version": "1.7",
+        "date": "2026-12-31",
+        "title": "OPEN MIC",
+        "notes": [
+          "Voice chat. Hold V to talk, or LB / L1 on a controller. There is an open mic setting, and you can mute anybody on the voting screen.",
+          "Bots hear you. Say who you think it is and they answer, out loud and in the chat. Your voice is turned into text on your own PC and is never sent to a voice service.",
+          "Bots have real voices: recordings of real people, no text-to-speech. Every bot in a match sounds different.",
+          "Bots talk smarter. They remember who killed whom, who accused whom and what they said before, they know who you mean by \"he\", and they check your story against what happened.",
+          "Update log. Read what changed in every version from the main menu.",
+          "Everybody in a room needs version 1.7."
+        ],
+        "tagline": "Voice chat, and bots that talk back.",
+        "banner": "web/banner-1.7.jpg"
+      },
+      {
         "version": "1.6",
         "date": "2026-12-31",
         "title": "Crates with a scanner",
