@@ -71,6 +71,20 @@
     "download": true,
     "updates": [
       {
+        "version": "1.4",
+        "date": "2026-12-31",
+        "title": "Pier 9 and secret goals",
+        "notes": [
+          "New map: Pier 9, a harbour with a cargo ship you can board, a crane, a fish market, an office and stacked containers. Falling in the water kills you.",
+          "Pick the map before a match, or leave it on Random.",
+          "The hacker gets a secret goal every round, like a long shot or getting a clean player banned. Each one pays $500, even if they lose.",
+          "Against bots you now get to be the hacker about every third or fourth match, and never wait more than five.",
+          "Faster on High and Ultra.",
+          "The menu tells you when a new version is out.",
+          "Everyone in a room needs version 1.4."
+        ]
+      },
+      {
         "version": "1.3",
         "date": "2026-12-30",
         "title": "Surround sound, real deaths, talking bots",
