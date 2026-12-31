@@ -71,6 +71,19 @@
     "download": true,
     "updates": [
       {
+        "version": "1.3",
+        "date": "2026-12-30",
+        "title": "Surround sound, real deaths, talking bots",
+        "notes": [
+          "Surround sound: hear left, right, front and behind on headphones, or use 5.1 and 7.1 speakers. Walls muffle sound and rooms echo.",
+          "Deaths depend on where the shot lands: people fold, twist, lose a leg or get thrown by grenades, and they drop their gun. Blood can be turned off.",
+          "Ready button when you pick your gun and when you vote. You can change your vote until you press it.",
+          "Bots chat, answer what you type, and argue with each other. Press Enter to chat during a fight too.",
+          "Some bots spin for no reason, so spinning isn't proof any more.",
+          "Everyone in a room needs version 1.3."
+        ]
+      },
+      {
         "version": "1.2",
         "date": "2026-12-30",
         "title": "Smarter bots",
