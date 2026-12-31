@@ -71,6 +71,20 @@
     "download": true,
     "updates": [
       {
+        "version": "1.8",
+        "date": "2026-12-31",
+        "title": "SAY MY NAME",
+        "tagline": "Bots now say whole sentences out loud, with your name in them.",
+        "banner": "web/banner-1.8.jpg",
+        "notes": [
+          "Bots speak in whole sentences: who they saw, who got them, and who they're voting for. Names too.",
+          "New voices: an AI voice runs on the host's PC, using voices that volunteers donated for this. Nothing is sent to a voice service.",
+          "Laughs and sighs are still recordings of real people.",
+          "Fixed a very deep laugh that sounded wrong. Mostly.",
+          "Friends with version 1.7 can still join a 1.8 room."
+        ]
+      },
+      {
         "version": "1.7",
         "date": "2026-12-31",
         "title": "OPEN MIC",
