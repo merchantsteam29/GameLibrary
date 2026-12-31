@@ -71,6 +71,22 @@
     "download": true,
     "updates": [
       {
+        "version": "1.9",
+        "date": "2026-12-31",
+        "title": "MIND THE GAP",
+        "tagline": "A subway station to fight in, and a train that does not stop.",
+        "banner": "web/banner-1.9.jpg",
+        "notes": [
+          "New map: Station 13. Two platforms, two parked trains you can walk through, a ticket hall on a bridge above them, an underpass, a workshop and dark service tunnels.",
+          "One track is still in use. When the red lamps flash and you hear it coming, get off the rails. The train hits hackers and everybody else.",
+          "Bots know the station and stay off the live track.",
+          "The kill feed now says when somebody fell in the harbour, got hit by the train or blew up.",
+          "A random map is less likely to be the one you just played.",
+          "Something is hidden in the main menu. Up, up...",
+          "Everybody in a room needs version 1.9."
+        ]
+      },
+      {
         "version": "1.8",
         "date": "2026-12-31",
         "title": "SAY MY NAME",
