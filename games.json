@@ -71,6 +71,23 @@
     "download": true,
     "updates": [
       {
+        "version": "2.0",
+        "date": "2026-12-31",
+        "title": "PARTNERS IN CRIME",
+        "tagline": "Two hackers, one knife each, and four new cases.",
+        "banner": "web/banner-2.0.jpg",
+        "notes": [
+          "New game mode: two hackers. They know each other, can't hurt each other, and share one kill goal. You have to ban both. Pick it in the match settings. It needs at least 6 players, bots count.",
+          "Everybody carries a knife. Press 3 to hold it, or T for a quick cut from any gun. Two cuts from the front, one from behind. Bots use theirs too.",
+          "Four new cases with 44 new things: Nightmare, Underground, Neon and Wild.",
+          "New things to wear: gloves, hats and masks, charms that swing on your gun, and knives. Other players see all of it.",
+          "12 new gun finishes that change the shape of the gun, like a dragon, a skull and a subway train.",
+          "Every case still has the free scanner: you see exactly what you get before you take it. In-game money only.",
+          "The shop shows a real picture of every item.",
+          "Everybody in a room needs version 2.0."
+        ]
+      },
+      {
         "version": "1.9",
         "date": "2026-12-31",
         "title": "MIND THE GAP",
