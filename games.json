@@ -71,6 +71,24 @@
     "download": true,
     "updates": [
       {
+        "version": "2.1",
+        "date": "2027-01-01",
+        "title": "STEP RIGHT UP",
+        "tagline": "An abandoned amusement park, nine new cheats, and ways to catch them.",
+        "banner": "web/banner-2.1.jpg",
+        "notes": [
+          "New map: Happyland, an amusement park that closed a long time ago. A ferris wheel you can walk under, a carousel, bumper cars, a circus tent, game stalls and a fun house with a mirror maze. You walk in through the clown's mouth.",
+          "The roller coaster still runs. Stay off the rails when you hear it coming.",
+          "Fixed: the anti-cheat no longer names you just for having cheats switched on. It only counts cheats you really use, you get a warning at 70%, and after it names you it leaves you alone for a while.",
+          "Nine new cheats, 41 in all. Troll cheats: swap places with somebody, turn their screen upside down, make them drop their gun, or become a giant or tiny. Sneaky cheats: a fake copy of you that runs off, silent steps, a lag spike, and footsteps you can see.",
+          "New tools for clean players: a camera you stick on a wall (4), one every round, and a cheat scan (Z), one every match. What they find is proof you can show at the vote, and bots listen to it.",
+          "Four new cases with 44 new things: Snack, Space, Ice and Medieval. Pizza guns, a baguette knife, a space helmet, a snowman head, a crown.",
+          "Stats and ranks. Your profile shows your kills, wins, headshots and hackers banned. Play to go from Fresh Install up to BLATANT. Ranks are only for show.",
+          "Every case still has the free scanner: you see exactly what you get before you take it. In-game money only.",
+          "Everybody in a room needs version 2.1."
+        ]
+      },
+      {
         "version": "2.0",
         "date": "2026-12-31",
         "title": "PARTNERS IN CRIME",
