@@ -71,6 +71,26 @@
     "download": true,
     "updates": [
       {
+        "version": "2.2",
+        "date": "2027-01-01",
+        "title": "CASE CLOSED",
+        "tagline": "A whole new way to vote, and being innocent is fun now.",
+        "banner": "web/banner-2.2.jpg",
+        "notes": [
+          "Voting is now a detective board. Everybody's photo hangs on it, the evidence is pinned under a screen that plays it back, and you vote by stamping a photo in your own colour. You see every stamp land.",
+          "When the votes are in, the case gets closed: the stamps land one by one, and the photo flips over to show if they really were the hacker.",
+          "Getting banned for being good should be rare now. Half of the players have to agree, and bots only vote when they have real proof. The board shows evidence, not who has the most kills.",
+          "Saw something odd? Press H to mark it. The last seconds go on the board as a replay for everybody. Bots do it too, but they are sometimes wrong.",
+          "Innocents have more to do: every 3 kills earn a scan or a camera, you get a secret goal each round, and winning pays $3,000, the same as the hacker. Stamping the right person pays extra.",
+          "Banned? You can keep watching and mark things for the others.",
+          "New cheat menu. Every cheat says what it does, and a colour shows if people can tell. Point at one and press 5 to 0 to put it on that key.",
+          "Shooting and moving feel better: the gun settles down after a burst, recoil follows a pattern you can learn, and a click or jump pressed a moment too early still counts.",
+          "Bots don't run on the spot against walls in a fight any more, and it's a bit easier to dodge their shots.",
+          "Cleaner main menu and settings, a new How to play page, and short tips in your first matches.",
+          "Everybody in a room needs version 2.2."
+        ]
+      },
+      {
         "version": "2.1",
         "date": "2027-01-01",
         "title": "STEP RIGHT UP",
